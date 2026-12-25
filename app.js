@@ -7,34 +7,34 @@ const HOT = '#ff4f1f', ENCRE = '#0e1012';
 /* ========== CONTENU À PERSONNALISER ========== */
 const RESULTATS = [
   { n: 'Plus de trafic', r: 'Être trouvé par les bonnes personnes, puis publier régulièrement sans y passer ses journées.',
-    p: [['RRACKS', 'Refonte du site, référencement naturel, contenus et campagnes en ligne. Trafic et ventes en hausse.'],
-        ['Agents SEO', 'Système qui analyse les pages concurrentes, améliore les articles et les envoie vers WordPress.'],
-        ['Contenus', 'Agents qui déclinent un même sujet en article, post LinkedIn et post X.']] },
+    p: [['RRACKS', 'Refonte du site, référencement naturel, contenus et campagnes en ligne. Trafic et ventes en hausse.', ['Site web', 'SEO', 'Contenus', 'Publicité en ligne']],
+        ['Agents SEO', 'Système qui analyse les pages concurrentes, améliore les articles et les envoie vers WordPress.', ['SEO', 'Agents IA', 'WordPress']],
+        ['Contenus', 'Agents qui déclinent un même sujet en article, post LinkedIn et post X.', ['Agents IA', 'Blog', 'LinkedIn', 'X']]] },
   { n: 'Plus de clients', r: 'Transformer les contacts en rendez-vous, sans en perdre en route.',
-    p: [['Palm.ai', 'Tunnel de vente construit de bout en bout, séquences automatisées dans HubSpot, prospection et salons.'],
-        ['AlloBrain', 'CRM et pipeline remis à plat, processus de vente automatisé, suivi des opportunités centralisé.']] },
+    p: [['Palm.ai', 'Tunnel de vente construit de bout en bout, séquences automatisées dans HubSpot, prospection et salons.', ['CRM', 'HubSpot', 'Automatisation', 'Prospection']],
+        ['AlloBrain', 'CRM et pipeline remis à plat, processus de vente automatisé, suivi des opportunités centralisé.', ['CRM', 'Automatisation', 'Suivi commercial']]] },
   { n: 'Plus de ventes', r: 'Une offre plus claire, des supports convaincants et un achat plus simple.',
-    p: [['LVH', 'Offre d’une PME repensée pour la différencier sur un marché saturé, avec prototype et plan d’action.'],
-        ['Palm.ai', 'Démonstrations, propositions, argumentaires et modèles de retour sur investissement.'],
-        ['E-commerce', 'Boutiques Shopify lancées et optimisées, de l’acquisition au service client.']] },
+    p: [['LVH', 'Offre d’une PME repensée pour la différencier sur un marché saturé, avec prototype et plan d’action.', ['Stratégie', 'Offre', 'Prototype']],
+        ['Palm.ai', 'Démonstrations, propositions, argumentaires et modèles de retour sur investissement.', ['Démonstrations', 'Supports de vente', 'Calcul du ROI']],
+        ['E-commerce', 'Boutiques Shopify lancées et optimisées, de l’acquisition au service client.', ['Site e-commerce', 'Shopify', 'Acquisition']]] },
   { n: 'Plus de temps', r: 'Retirer des journées ce qui se répète.',
-    p: [['Toyota', '40 minutes gagnées par jour et par chef d’équipe grâce aux routines digitalisées.'],
-        ['Bon Lundi', 'Podcast produit et mis en ligne automatiquement, 35 épisodes en ligne en décembre 2026.'],
-        ['Assistant vocal', 'Agent qui lit et rédige les e-mails, gère l’agenda et les tâches depuis un message audio.']] },
+    p: [['Toyota', '40 minutes gagnées par jour et par chef d’équipe grâce aux routines digitalisées.', ['Logiciel', 'Digitalisation', 'Formation']],
+        ['Bon Lundi', 'Podcast produit et mis en ligne automatiquement, 35 épisodes en ligne en décembre 2026.', ['Podcast', 'Automatisation', 'IA']],
+        ['Assistant vocal', 'Agent qui lit et rédige les e-mails, gère l’agenda et les tâches depuis un message audio.', ['Agent IA', 'E-mails', 'Agenda']]] },
   { n: 'Plus de fiabilité', r: 'Moins d’oublis, moins de ressaisies, une seule façon de faire.',
-    p: [['Gestion locative', 'Virements rapprochés des loyers attendus, impayés signalés, relances préparées.'],
-        ['Toyota', 'Un standard commun à la place d’une méthode différente par atelier.'],
-        ['Maraudes', 'Rappels automatiques et contrôle de ce qui manque avant chaque sortie.']] },
+    p: [['Gestion locative', 'Virements rapprochés des loyers attendus, impayés signalés, relances préparées.', ['Application', 'Automatisation', 'Documents PDF']],
+        ['Toyota', 'Un standard commun à la place d’une méthode différente par atelier.', ['Logiciel', 'Processus', 'Guide d’utilisation']],
+        ['Maraudes', 'Rappels automatiques et contrôle de ce qui manque avant chaque sortie.', ['Application', 'Automatisation']]] },
   { n: 'Plus d’autonomie', r: 'Des équipes qui utilisent l’outil, et qui savent le faire évoluer.',
-    p: [['Toyota', 'Plus de 250 utilisateurs accompagnés dans 26 services, avec des administrateurs formés sur place.'],
-        ['Palm.ai', 'Formation des utilisateurs, documentation et intégration d’un commercial.']] },
+    p: [['Toyota', 'Plus de 250 utilisateurs accompagnés dans 26 services, avec des administrateurs formés sur place.', ['Formation', 'Conduite du changement', 'Support']],
+        ['Palm.ai', 'Formation des utilisateurs, documentation et intégration d’un commercial.', ['Formation', 'Documentation']]] },
   { n: 'Plus de clarté', r: 'Des chiffres à jour pour décider, sans avoir à les réclamer.',
-    p: [['Palm.ai', 'Tableaux de bord de pilotage commercial et objectifs trimestriels.'],
-        ['AlloBrain', 'Suivi client centralisé et préparation du comité d’investissement.']] },
+    p: [['Palm.ai', 'Tableaux de bord de pilotage commercial et objectifs trimestriels.', ['Tableaux de bord', 'HubSpot', 'Objectifs']],
+        ['AlloBrain', 'Suivi client centralisé et préparation du comité d’investissement.', ['CRM', 'Reporting']]] },
   { n: 'Un outil sur mesure', r: 'Quand rien sur le marché ne correspond à votre façon de travailler.',
-    p: [['Maraudes', 'Plateforme web et mobile pour associations, conçue et développée de A à Z.'],
-        ['RockLean', 'Agent IA d’équipe dans Slack et WhatsApp, avec une mémoire partagée.'],
-        ['Tournois°', 'Logiciels de tournois et générateur de feuilles de match en PDF.']] }
+    p: [['Maraudes', 'Plateforme web et mobile pour associations, conçue et développée de A à Z.', ['Site web', 'Application mobile', 'Base de données']],
+        ['RockLean', 'Agent IA d’équipe dans Slack et WhatsApp, avec une mémoire partagée.', ['Agent IA', 'Slack', 'WhatsApp']],
+        ['Tournois°', 'Logiciels de tournois et générateur de feuilles de match en PDF.', ['Logiciel', 'Génération de PDF']]] }
 ];
 const FONCTIONS = [
   { n: 'Commercial', i: ['Formulaire', 'E-mail', 'Appel'], c: 'Qualifie la demande et prépare la proposition', h: 'Vous validez le prix', o: ['Contact enregistré', 'Offre envoyée', 'Relance prévue'] },
@@ -117,7 +117,7 @@ const relance = toile(ecran, (c, W, H, t) => {
   });
   c.globalAlpha = 1;
 });
-const fiche = d => `<div class="proj"><p style="--i:0">${d.r}</p><ul>${d.p.map(([a, b], i) => `<li style="--i:${i + 1}"><b>${a}</b><span>${b}</span></li>`).join('')}</ul></div>`;
+const fiche = d => `<div class="proj"><p style="--i:0">${d.r}</p><ul>${d.p.map(([a, b, tags], i) => `<li style="--i:${i + 1}"><b>${a}</b><div>${b}<ul class="tags" aria-label="Concrètement">${tags.map(x => `<li>${x}</li>`).join('')}</ul></div></li>`).join('')}</ul></div>`;
 $('#rlist').innerHTML = RESULTATS.map((d, i) => `<li class="r"><button type="button" aria-controls="b-${i}">${d.n}</button><div class="body" id="b-${i}"><div>${fiche(d)}</div></div></li>`).join('');
 const lis = $$('#rlist .r');
 function placer() {
