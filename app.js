@@ -34,7 +34,7 @@ const RESULTATS = [
   { n: 'Un outil sur mesure', r: 'Quand rien sur le marché ne correspond à votre façon de travailler.',
     p: [['Maraudes', 'Plateforme web et mobile pour associations, conçue et développée de A à Z.', ['Site web', 'Application mobile', 'Base de données']],
         ['RockLean', 'Agent IA d’équipe dans Slack et WhatsApp, avec une mémoire partagée.', ['Agent IA', 'Slack', 'WhatsApp']],
-        ['Tournois°', 'Logiciels de tournois et générateur de feuilles de match en PDF.', ['Logiciel', 'Génération de PDF']]] }
+        ['Tournois°', 'Logiciels de tournois et générateur de feuilles de match en PDF.', ['Logiciel', 'Application web']]] }
 ];
 const FONCTIONS = [
   { n: 'Commercial', i: ['Formulaire', 'E-mail', 'Appel'], c: 'Qualifie la demande et prépare la proposition', h: 'Vous validez le prix', o: ['Contact enregistré', 'Offre envoyée', 'Relance prévue'] },
